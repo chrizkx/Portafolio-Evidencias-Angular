@@ -1,0 +1,111 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+  margin: 0;
+  padding: 0;
+}
+
+h2 {
+  text-align: center;
+  color: #1f2937;
+  margin-top: 20px;
+}
+
+form {
+  width: 420px;
+  margin: 20px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input,
+select {
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+button[type="submit"] {
+  background: #2563eb;
+  color: white;
+}
+
+button[type="button"] {
+  background: #6b7280;
+  color: white;
+}
+
+hr {
+  width: 80%;
+  margin: 25px auto;
+}
+
+ul {
+  width: 80%;
+  margin: auto;
+  padding: 0;
+}
+
+li {
+  list-style: none;
+  background: white;
+  margin-bottom: 12px;
+  padding: 15px;
+  border-radius: 14px;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+}
+
+li button {
+  margin: 6px 4px 0 0;
+  font-size: 13px;
+}
+
+li button:nth-child(2) {
+  background: #f59e0b;
+  color: white;
+}
+
+li button:nth-child(3) {
+  background: #dc2626;
+  color: white;
+}
+
+li button:nth-child(4) {
+  background: #22c55e;
+  color: white;
+}
+
+li button:nth-child(5) {
+  background: #1877f2;
+  color: white;
+}
+
+li button:nth-child(6) {
+  background: black;
+  color: white;
+}
